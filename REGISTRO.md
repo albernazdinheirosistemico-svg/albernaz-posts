@@ -13,6 +13,7 @@ acrescentar uma linha aqui.
 | Calendário Instagram Oficina da Vida | https://claude.ai/artifact/F8i7ybqQBKxmKg69aqDqXh |
 | **Central de Postagens (artes prontas + histórico)** | https://claude.ai/artifact/9Bj2Qa1nH3DSB97dgefFzP |
 | Posts Albernaz Terapias | https://claude.ai/artifact/SFgyuvqWBeA86grZGVZ9QV |
+| Logos Águas de Origem (4 opções, 06/12/2026; arquivos em `marca-aguas-de-origem/`) | https://claude.ai/artifact/2WDQsTfrqL5fNaRBNf4NU6 |
 | Metricool (agendamento) | Conectado só ao @albernazterapias (desde 28/09/2026) |
 
 ## Postagens
