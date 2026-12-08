@@ -43,8 +43,6 @@ p{margin:0 0 14px}
 .price{display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px;margin-top:8px}
 .price b{font:600 30px "Cormorant Garamond",serif;white-space:nowrap}
 .small{font-size:14px;opacity:.85}
-.cupom{display:none;font-size:14px;color:var(--soft);margin-top:10px}.hero .cupom{color:#cbbcd8}
-.cupom.on{display:block}
 .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,56px)}
 .recognize p.big{font:500 clamp(24px,3.4vw,31px)/1.32 "Cormorant Garamond",serif;margin-bottom:12px}
 .gains{list-style:none;padding:0;margin:0;display:grid;gap:16px}
@@ -111,7 +109,6 @@ a{color:var(--gold)}
 <div class="cta">
 <p class="lead">Para ver no papel o que é seu e o que você só carregou. E sentir que pode escolher diferente.</p>
 <div class="price"><a class="buy" href="https://pay.kiwify.com.br/Ku9Zggi?src=pagina">Quero o meu caderno</a><span><b>R$ 37</b> <span class="small">· Pix ou cartão</span></span></div>
-<p class="cupom" data-cupom>Até 24/12, use o cupom NATAL27 na hora do pagamento.</p>
 </div>
 </div>
 </header>
@@ -239,7 +236,6 @@ a{color:var(--gold)}
 <li>Acesso por e-mail logo após o pagamento</li>
 </ul>
 <div class="price"><b>R$ 37</b><a class="buy" href="https://pay.kiwify.com.br/Ku9Zggi?src=pagina">Quero o meu caderno</a></div>
-<p class="cupom" data-cupom>Até 24/12, use o cupom NATAL27 na hora do pagamento.</p>
 <div class="guar"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><path d="M17 2 30 7v9c0 8-5.6 13.6-13 16C9.6 29.6 4 24 4 16V7z" fill="none" stroke="currentColor" stroke-width="2"/><path d="m11 17 4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.2"/></svg><span><b style="color:var(--ink)">Garantia de 7 dias.</b> Se o caderno não fizer sentido para você, peça o reembolso em até 7 dias depois da compra e receba o valor de volta. Pagamento seguro pela Kiwify.</span></div>
 </div>
 </div>
@@ -265,7 +261,6 @@ a{color:var(--gold)}
 <h2>Nenhum rio corre sozinho</h2>
 <p>Sua história começou antes de você. Os caminhos que você escolhe daqui para frente são seus.</p>
 <a class="buy" href="https://pay.kiwify.com.br/Ku9Zggi?src=pagina">Quero o meu caderno · R$ 37</a>
-<p class="cupom" data-cupom>Até 24/12, use o cupom NATAL27 na hora do pagamento.</p>
 </div>
 </section>
 </main>
@@ -277,11 +272,4 @@ a{color:var(--gold)}
 <p>WhatsApp <a href="https://wa.me/5527992468189">+55 27 99246-8189</a> · Instagram <a href="https://www.instagram.com/albernazterapias/">@albernazterapias</a></p>
 </div>
 </footer>
-<script>
-{
-/* cupom NATAL27: aparece só de 11/12 0h a 24/12 23h59 (horário de Brasília) */
-const t=Date.now(),ini=Date.UTC(2026,11,11,3,0,0),fim=Date.UTC(2026,11,25,2,59,59);
-if(t>=ini&&t<=fim)for(const el of document.querySelectorAll('[data-cupom]'))el.classList.add('on');
-}
-</script>
 </body></html>
