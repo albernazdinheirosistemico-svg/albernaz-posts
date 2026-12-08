@@ -272,4 +272,9 @@ a{color:var(--gold)}
 <p>WhatsApp <a href="https://wa.me/5527992468189">+55 27 99246-8189</a> · Instagram <a href="https://www.instagram.com/albernazterapias/">@albernazterapias</a></p>
 </div>
 </footer>
+<script>
+/* Se a página for aberta com ?src=algo (ex.: ?src=anuncio), os botões levam esse src para a Kiwify, e o relatório separa as vendas por origem. */
+(function(){var m=location.search.match(/[?&]src=([a-z0-9_-]{1,30})/i);if(!m)return;
+document.querySelectorAll('a.buy').forEach(function(a){a.href=a.href.replace(/src=[^&]*/,'src='+m[1]);});})();
+</script>
 </body></html>
