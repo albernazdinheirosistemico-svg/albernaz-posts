@@ -3,21 +3,21 @@
 Objetivo: quem chega pelo Reels entende em 3 segundos o que é o perfil e tem motivo para seguir.
 
 ## 1. Nome (campo pesquisável)
-`Ana Albernaz | Constelação Familiar` (35 caracteres; o campo "Nome" entra na busca do Instagram)
+`Ana Albernaz | Terapeuta Sistêmica` (o campo "Nome" entra na busca do Instagram)
 
-## 2. Bio (146 de 150 caracteres)
+## 2. Bio (corrigida em 20/12 pela Ana: 145 de 150)
 ```
-Terapeuta sistêmica 🌊
-Constelação familiar e na água
-Feminino, codependência e dinheiro
+Terapeuta sistêmica e consteladora familiar na água 🌊
+Olhar sistêmico sobre mulher, feminino e dinheiro
 💻 Atendimento online
-👇 Comece pelo caderno Águas de Origem
+👇 Águas de Origem
 ```
+Nunca usar "Dinheiro Sistêmico" (é o nome do curso da professora da Ana).
 Links: 1º link = página do Águas de Origem; 2º link = WhatsApp (wa.me/5527992468189), título "Atendimento".
 Botão de contato: ative "WhatsApp" em Editar perfil > Opções de contato.
 
 ## 3. Posts fixados (até 3, nesta ordem)
-1. Carrossel "Comece por aqui" (desta pasta, quando for postado)
+1. (Carrossel "Comece por aqui" EXCLUÍDO pela Ana em 20/12: tinha informações erradas. Refazer só com aprovação.)
 2. Reels da Júlia (15/12) — recorde de 27 compartilhamentos
 3. Reels "Por trás da mulher que faz o Natal" (18/12) — melhor retenção (45% de pulo)
 Até postar o carrossel, fixe o carrossel da cadeira (22/11) no lugar dele.
