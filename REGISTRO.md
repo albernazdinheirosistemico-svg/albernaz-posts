@@ -23,3 +23,4 @@ acrescentar uma linha aqui.
 | 30/09/2026 | @albernazterapias | Carrossel (6 imagens) | Não registrado na época | https://claude.ai/code/session_018QxtAXv9E9mBUXRXDQ4hVb | `2026-09-30-codependencia/` |
 | 30/09/2026 | @albernazterapias | Reels | Não registrado na época | https://claude.ai/code/session_018QxtAXv9E9mBUXRXDQ4hVb | `2026-09-30-reels-codependencia/` |
 | 30/09/2026 | @ong.oficina.da.vida | Stories (5 imagens): patrocínio pela Rouanet e pela LICC | **Aguardando aprovação da Ana.** Plano: agendar pelo Metricool depois que a ONG for conectada lá | https://claude.ai/code/session_01NLwa2NVuMMVhEXVRnEH2mB | `2026-09-30-stories-patrocinio-oficina/` |
+| 01/01/2027 | @albernazterapias | Anúncio do caderno Águas de Origem (vídeo + imagem) | **Aguardando aprovação da Ana.** Não publicado | https://claude.ai/code/session_01YUa59cRi4LtNNgmeUXDdhR | `2027-01-01-anuncio-aguas-de-origem/` |
