@@ -272,4 +272,15 @@ a{color:var(--gold)}
 <p>WhatsApp <a href="https://wa.me/5527992468189">+55 27 99246-8189</a> · Instagram <a href="https://www.instagram.com/albernazterapias/">@albernazterapias</a></p>
 </div>
 </footer>
+<script>
+/* Leva a origem da visita (ex.: ?src=anuncio-a) até o checkout da Kiwify, para saber qual anúncio vendeu. Sem origem, continua "pagina". */
+(function(){
+  var aqui=new URLSearchParams(location.search), nomes=["src","sck","utm_source","utm_medium","utm_campaign","utm_term","utm_content"];
+  document.querySelectorAll('a[href^="https://pay.kiwify.com.br/"]').forEach(function(a){
+    var u=new URL(a.href);
+    nomes.forEach(function(n){ if(aqui.get(n)) u.searchParams.set(n,aqui.get(n)); });
+    a.href=u.toString();
+  });
+})();
+</script>
 </body></html>
