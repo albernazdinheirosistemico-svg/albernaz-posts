@@ -1,0 +1,4 @@
+Story 1: só a imagem de anúncio.
+Story 2: figurinha de enquete
+Pergunta: Qual você quer ver primeiro?
+Opções: Pertencimento / Ordem / Equilíbrio
