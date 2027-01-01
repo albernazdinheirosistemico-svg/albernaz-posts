@@ -1,4 +1,5 @@
+Escolher UMA cor: creme ou verde.
 Story 1: só a imagem de anúncio.
 Story 2: figurinha de enquete
-Pergunta: Qual você quer ver primeiro?
-Opções: Pertencimento / Ordem / Equilíbrio
+Pergunta: Você já conhecia as ordens do amor?
+Opções: Sim / Ainda não
